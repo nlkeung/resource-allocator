@@ -1,0 +1,5 @@
+.git
+.gitignore
+#!include:.gitignore
+.env
+target/
