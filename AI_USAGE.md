@@ -487,7 +487,7 @@ iteration.
 - `README.md`: Sample Client section (part)
 **How we used/checked the output:** Reviewed the code and docs, fixed the
 README wording, and ran `client/e2e.sh` against the service locally: 30/30
-checks pass. Merged in #__.
+checks pass. Merged in #46.
 **Tokens:** 200 / 90,000 / 650,000 / 21,259,800 / **22,000,000**
 
 ### 2026-10-17 to 2026-10-22 — Leila Erhili — Claude Code / Claude Opus 5.5
